@@ -27,7 +27,7 @@ Mods created by Darkness (dota2skinchanger) are not accepted for publication.
 :::
 
 ### Modified Versions of Other Authors' Mods
-Minor edits to someone else's mod do not count as original work. These include:
+Minor edits to someone else's mod do not count as original work. Edits to original game files do not count as modifying someone else's mod. These include:
 - changing the color, hue, brightness, or saturation of effects, models, or textures (recoloring);
 - replacing a few textures, icons, or sounds in a finished mod;
 - renaming the mod or its files, or repackaging the archive without substantial changes.
@@ -50,9 +50,19 @@ If a mod is assembled with a builder (an online service or program) that outputs
 - Presenting such a mod as your own work is a violation of the authorship rules.
 
 ### Simple Works (CSS, buttons, etc.)
-For small works, such as a play button made of a single CSS file, it is hard to prove copying, so the result is judged rather than the intent. If a work differs from an already published one only in color values, sizes, or other minor parameters, it is treated as a recolor and is not accepted without the original author's permission. Works with a clearly different design are accepted: a different shape, structure, animation, or behavior.
+These are small works, such as a play button or the match accept popup made of a single CSS file. They are compared with the **original game file** and with already published mods.
 
-The moderation team may ask for proof of authorship.
+Recoloring an original game file is allowed if you chose the palette yourself. The fact that another mod already changes the same lines of the original is not copying in itself.
+
+A work **is not accepted** without the author's permission if at least one of the following applies:
+- it repeats another mod's changes that are unrelated to color: sizes, offsets, timings, animations, added or removed properties;
+- it repeats colors chosen by another author (including transparency);
+- it retains distinctive traces of someone else's file: comments, names, typos, unusual formatting;
+- there is direct proof that someone else's file was used as the base.
+
+If another mod changes only colors in the original, and your work has its own palette, it is considered independent.
+
+In a dispute, the moderation team compares both files with the original and may ask for proof of authorship. The publication date shows who published first, but it does not prove copying in itself.
 
 ::: warning Consequences
 Passing off someone else's mod as your own will result in the submission being rejected. If this is discovered after publication, the mod will be removed.
